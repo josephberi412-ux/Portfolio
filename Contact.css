@@ -1,0 +1,275 @@
+/*=========================
+CONTACT PAGE
+=========================*/
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    scroll-behavior:smooth;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#f5f5f5;
+    color:#222;
+}
+
+/*=========================
+ HEADER
+=========================*/
+
+header{
+    width:100%;
+    height:85px;
+    background:#000;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:0 8%;
+    position:fixed;
+    top:0;
+    left:0;
+    z-index:1000;
+    box-shadow:0 5px 15px rgba(0,0,0,.35);
+    flex-wrap: wrap;
+}
+
+/*=========================
+ LOGO
+=========================*/
+
+.logo a{
+    text-decoration:none;
+    background:#fff;
+    padding:12px 22px;
+    border-radius:6px;
+    font-size:26px;
+    font-weight:700;
+    transition:.4s;
+    flex-wrap: wrap;
+}
+
+.logo a:hover{
+    transform:scale(1.05);
+}
+
+.black{
+    color:#000;
+}
+
+.red{
+    color:#b90000;
+}
+
+/*=========================
+ NAVIGATION
+=========================*/
+
+nav ul{
+    list-style:none;
+    display:flex;
+    gap:35px;
+}
+
+nav ul li{
+    position:relative;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#fff;
+    font-size:17px;
+    font-weight:500;
+    transition:.3s;
+}
+
+/* Right-to-left underline */
+
+nav ul li a::after{
+
+    content:'';
+    position:absolute;
+    width:0;
+    height:3px;
+    right:0;
+    bottom:-8px;
+    background:#b90000;
+    transition:.4s;
+
+}
+
+nav ul li a:hover::after{
+
+    left:0;
+    right:auto;
+    width:100%;
+
+}
+
+nav ul li a:hover{
+
+    color:#b90000;
+
+}
+
+/*=========================
+ HERO
+=========================*/
+
+.hero{
+
+    width:100%;
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:120px 8% 70px;
+    gap:80px;
+    background:white;
+
+}
+.contact-page{
+
+    padding:140px 8% 80px;
+    background:#f5f5f5;
+    min-height:100vh;
+
+}
+
+.contact-page h1{
+
+    text-align:center;
+    font-size:50px;
+    margin-bottom:20px;
+
+}
+
+.contact-page span{
+
+    color:#b90000;
+
+}
+
+.contact-intro{
+
+    text-align:center;
+    max-width:800px;
+    margin:0 auto 60px;
+    line-height:1.8;
+    color:#666;
+    font-size:18px;
+
+}
+
+.contact-container{
+
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+
+}
+
+.contact-info{
+
+    display:flex;
+    flex-direction:column;
+    gap:25px;
+
+}
+
+.info-box{
+
+    background:#fff;
+    padding:30px;
+    border-radius:15px;
+    text-align:center;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+    transition:.4s;
+
+}
+
+.info-box:hover{
+
+    transform:translateY(-8px);
+
+}
+
+.info-box i{
+
+    font-size:45px;
+    color:#230fff;
+    margin-bottom:15px;
+
+}
+
+.info-box a{
+
+    text-decoration:none;
+    color:#878787;
+    font-weight:600;
+
+}
+
+.contact-form{
+
+    background:#fff;
+    padding:35px;
+    border-radius:15px;
+    box-shadow:0 10px 25px rgba(0,0,0,.12);
+
+}
+
+.contact-form form{
+
+    display:flex;
+    flex-direction:column;
+    gap:20px;
+
+}
+
+.contact-form input,
+.contact-form textarea{
+
+    padding:15px;
+    border:1px solid #ddd;
+    border-radius:8px;
+    font-size:16px;
+    outline:none;
+
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus{
+
+    border:2px solid #b90000;
+
+}
+
+.contact-form button{
+
+    background:#000;
+    color:#fff;
+    border:none;
+    padding:16px;
+    font-size:17px;
+    border-radius:8px;
+    cursor:pointer;
+    transition:.4s;
+
+}
+
+.contact-form button:hover{
+
+    background:#b90000;
+
+}
+
+@media(max-width:900px){
+
+.contact-container{
+
+grid-template-columns:1fr;
+
+}
+
+}
